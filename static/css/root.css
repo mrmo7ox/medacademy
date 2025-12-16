@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;600;700&display=swap');
+:root{
+    --primary_color:rgb(255, 75, 174);
+    --secendry_color:rgb(0, 217, 255);
+    --font: 'Noto Kufi Arabic';
+    --element_bg:#EEEEEE;
+    --light_mode:#F5F5F5;
+    --dark_mode:#242424;
+    --dark_mode_2:#3d3d3d;
+    --tag:#ffae19;
+;
+}
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+background-color: #ffffff;
+}
